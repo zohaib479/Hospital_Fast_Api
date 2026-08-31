@@ -1,0 +1,126 @@
+{
+  "P001": {
+    "name": "John Doe",
+    "city": "New York",
+    "age": 30,
+    "gender": "Male",
+    "height": 5.9,
+    "weight": 160,
+    "bmi": 23.6,
+    "verdict": "Healthy",
+    "blood_pressure": {
+      "systolic": 120,
+      "diastolic": 80
+    }
+  },
+  "P003": {
+    "name": "Alice Johnson",
+    "city": "Chicago",
+    "age": 35,
+    "gender": "Female",
+    "height": 5.7,
+    "weight": 150,
+    "bmi": 22.9,
+    "verdict": "Healthy",
+    "blood_pressure": {
+      "systolic": 115,
+      "diastolic": 75
+    }
+  },
+  "P004": {
+    "name": "Bob Brown",
+    "city": "Houston",
+    "age": 40,
+    "gender": "Male",
+    "height": 6.0,
+    "weight": 180,
+    "bmi": 24.4,
+    "verdict": "Healthy",
+    "blood_pressure": {
+      "systolic": 125,
+      "diastolic": 85
+    }
+  },
+  "P005": {
+    "name": "zohaib Doe",
+    "city": "New York",
+    "age": 30,
+    "gender": "Male",
+    "height": 1.75,
+    "weight": 70.0,
+    "blood_pressure": {
+      "systolic": 115,
+      "diastolic": 75
+    },
+    "bmi": 22.857142857142858,
+    "verdict": "Normal weight"
+  },
+  "P007": {
+    "name": "johnSon Doe",
+    "city": "New York",
+    "age": 30,
+    "gender": "Male",
+    "height": 1.75,
+    "weight": 70.0,
+    "blood_pressure": {
+      "Chutya": 10
+    },
+    "bmi": 22.857142857142858,
+    "verdict": "Normal weight"
+  },
+  "P009": {
+    "name": "johnSon Doe",
+    "city": "New York",
+    "age": 30,
+    "gender": "Male",
+    "height": 1.75,
+    "weight": 700.0,
+    "blood_pressure": {
+      "Chutya": 10
+    },
+    "bmi": 228.57142857142858,
+    "verdict": "Obesity"
+  },
+  "P010": {
+    "name": "Ayesha Khan",
+    "city": "Lahore",
+    "age": 28,
+    "gender": "Female",
+    "height": 1.7,
+    "weight": 62.0,
+    "blood_pressure": {
+      "systolic": 118,
+      "diastolic": 76
+    },
+    "bmi": 21.453287197231838,
+    "verdict": "Normal weight"
+  },
+  "P002": {
+    "name": "Ayesha Khan",
+    "city": "Lahore",
+    "age": 28,
+    "gender": "Female",
+    "height": 1.7,
+    "weight": 62.0,
+    "blood_pressure": {
+      "systolic": 118,
+      "diastolic": 76
+    },
+    "bmi": 21.453287197231838,
+    "verdict": "Normal weight"
+  },
+  "P011": {
+    "name": "Zunaira Khan",
+    "city": "Lahore",
+    "age": 28,
+    "gender": "Male",
+    "height": 1.72,
+    "weight": 622.0,
+    "blood_pressure": {
+      "systolic": 1153,
+      "diastolic": 76
+    },
+    "bmi": 210.24878312601408,
+    "verdict": "Obesity"
+  }
+}
